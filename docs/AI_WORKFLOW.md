@@ -54,3 +54,37 @@ _(Append as they happen. Mistakes documented here are mistakes not to repeat.)_
 
 - Data gaps: “run `pnpm run data -- --game <id> --verbose` and summarize logged gaps before touching curated JSON.”
 - Branding of sprites never relies on unofficial CDNs — check the URLs each entry stores.
+
+## Accessibility & v0.2.0 UI Patterns
+
+### 1. Type-Color Chip Contrast (`public/data/types.json`)
+WCAG 2.1 AA requires **4.5:1** for normal badge text. Against `#FFFFFF`, only `dark` (`#5f636d`, `6.01:1`) passes:
+
+| Type | Hex | vs `#FFFFFF` | AA Status | Recommended Fix |
+| --- | --- | --- | --- | --- |
+| normal | `#9299a1` | 2.88:1 | FAIL | Use `#111827` text (`6.16:1`) |
+| fighting | `#ef6239` | 3.24:1 | FAIL | Use `#111827` text (`5.47:1`) |
+| flying | `#8fa8de` | 2.38:1 | FAIL | Use `#111827` text (`7.45:1`) |
+| poison | `#b054cf` | 4.19:1 | FAIL | Darken bg to `#943eb0` (`>= 4.5:1` w/ `#FFFFFF`) |
+| ground | `#d97845` | 3.12:1 | FAIL | Use `#111827` text (`5.68:1`) |
+| rock | `#c5b48c` | 2.04:1 | FAIL | Use `#111827` text (`8.69:1`) |
+| bug | `#92bc2c` | 2.22:1 | FAIL | Use `#111827` text (`7.98:1`) |
+| ghost | `#8971b6` | 4.12:1 | FAIL | Darken bg to `#71599c` (`>= 4.5:1` w/ `#FFFFFF`) |
+| steel | `#5a8ea1` | 3.61:1 | FAIL | Use `#111827` text (`4.92:1`) |
+| fire | `#ff7043` | 2.74:1 | FAIL | Use `#111827` text (`6.46:1`) |
+| water | `#42a1f1` | 2.76:1 | FAIL | Use `#111827` text (`6.42:1`) |
+| grass | `#67c155` | 2.25:1 | FAIL | Use `#111827` text (`7.89:1`) |
+| electric | `#f7c531` | 1.62:1 | FAIL | Use `#111827` text (`10.97:1`) |
+| psychic | `#f96e9e` | 2.71:1 | FAIL | Use `#111827` text (`6.55:1`) |
+| ice | `#7ecdf7` | 1.76:1 | FAIL | Use `#111827` text (`10.11:1`) |
+| dragon | `#53a4cf` | 2.77:1 | FAIL | Use `#111827` text (`6.40:1`) |
+| dark | `#5f636d` | 6.01:1 | PASS | Keep `#FFFFFF` text |
+| fairy | `#ef8fea` | 2.15:1 | FAIL | Use `#111827` text (`8.27:1`) |
+
+### 2. Focus-Visible & Keyboard Navigation (v0.2.0 Team Builder)
+- **Focus-visible:** All interactive controls (picker cards, team slots, type filter chips) must use `:focus-visible` with a `2px solid` high-contrast ring and `2px` offset; never suppress `outline` without a visible replacement.
+- **Picker & team slots:** Support `ArrowLeft`/`ArrowRight`/`ArrowUp`/`ArrowDown` roving `tabindex` inside the 6-slot team grid and picker list, `Enter`/`Space` to select/assign, and `Escape` to close modals/popovers and return focus to the trigger.
+
+### 3. Sprite Alt-Text & Reduced Motion
+- **Sprites:** Use descriptive `alt="<Pokemon Name> sprite"` (or `alt="<Pokemon Name> shiny sprite"`) on standalone/card images; use `alt=""` with `aria-hidden="true"` when adjacent text already names the Pokémon.
+- **Reduced motion:** Wrap all planned smooth transitions and hover/slot animations in `@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }`.
