@@ -399,6 +399,8 @@ export default function Picker({ gameId }: Props) {
                     abilities={game.abilities}
                     moveDex={game.moves}
                     team={teamMons}
+                    dex={game.pokemon}
+                    versions={game.meta.versions}
                     onClose={() => setSelected(null)}
                   />
                 </div>
@@ -486,6 +488,10 @@ export default function Picker({ gameId }: Props) {
                           abilities={game.abilities}
                           moveDex={game.moves}
                           team={teamMons}
+                          dex={game.pokemon}
+                          versions={game.meta.versions}
+                          dex={game.pokemon}
+                          versions={game.meta.versions}
                           onClose={() => setSelected(null)}
                         />
                       </li>

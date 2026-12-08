@@ -13,6 +13,8 @@ import type { AbilityInfo, GamePokemon, LocalizedText, MoveInfo } from '../lib/d
 import { typeChipStyle } from '../lib/contrast';
 import { abilityEffect, abilityPeers } from '../lib/abilities';
 import MovePicker from './MovePicker';
+import WhereToFind from './WhereToFind';
+import EvolutionStrip from './EvolutionStrip';
 import { useLang } from '../lib/use-lang';
 import { NO_TEAM, TEAM_SIZE, useTeamStore } from '../lib/team';
 
@@ -29,6 +31,10 @@ interface Props {
   moveDex: Record<string, MoveInfo>;
   /** the game's current team, used to highlight shared abilities */
   team: GamePokemon[];
+  /** every species of the selected game (names, dex membership, encounters) */
+  dex: GamePokemon[];
+  /** the game's versions, for version-exclusive encounter chips */
+  versions: string[];
   onClose: () => void;
 }
 
@@ -83,6 +89,8 @@ export default function PokemonDetail({
   abilities,
   moveDex,
   team,
+  dex,
+  versions,
   onClose,
 }: Props) {
   const lang = useLang();
@@ -301,6 +309,10 @@ export default function PokemonDetail({
           </ul>
         </div>
       ) : null}
+
+      {/* T5.2 + T5.3: where to find it, and the evolution family */}
+      <WhereToFind mon={mon} dex={dex} versions={versions} lang={lang} />
+      <EvolutionStrip mon={mon} dex={dex} lang={lang} />
 
       {/* T4.2: four move slots + version-group-accurate move list */}
       <MovePicker

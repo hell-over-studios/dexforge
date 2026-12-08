@@ -20,6 +20,12 @@ data".
 | v0.6.0 gym leaders               | 0%   | data-model issue #5 opened                                                                         |
 | v1.0.0 share/polish              | 0%   |                                                                                                    |
 
+## Done 2026-12-06 — Where to find + evolution family (v0.5.0 content)
+
+- T5.2 (#73) and T5.3 (#71) on one PR: `WhereToFind` + `EvolutionStrip` in the sheet,
+  `src/lib/evolution.ts`; 224 unit tests, 18 e2e. With this, v0.5.0 content is complete
+  apart from curated data (#2–#4): the MINOR tag still needs owner approval.
+
 ## Done 2026-11-21 — 14 editions + second UX batch
 
 - Merged: #98–#102 (UX-01…UX-05), #103 (11 more games, Gen 1–6: 14 editions), #104
