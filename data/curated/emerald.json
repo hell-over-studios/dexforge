@@ -4,7 +4,10 @@
     {
       "species": "treecko",
       "kind": "gift",
-      "location": { "en": "Route 101, from Professor Birch", "es": "Ruta 101, del Prof. Abedul" },
+      "location": {
+        "en": "Route 101, from Professor Birch",
+        "es": "Ruta 101, del Prof. Abedul"
+      },
       "method": "Starter",
       "versions": ["emerald"],
       "minLevel": 5,
@@ -13,7 +16,10 @@
     {
       "species": "torchic",
       "kind": "gift",
-      "location": { "en": "Route 101, from Professor Birch", "es": "Ruta 101, del Prof. Abedul" },
+      "location": {
+        "en": "Route 101, from Professor Birch",
+        "es": "Ruta 101, del Prof. Abedul"
+      },
       "method": "Starter",
       "versions": ["emerald"],
       "minLevel": 5,
@@ -22,11 +28,80 @@
     {
       "species": "mudkip",
       "kind": "gift",
-      "location": { "en": "Route 101, from Professor Birch", "es": "Ruta 101, del Prof. Abedul" },
+      "location": {
+        "en": "Route 101, from Professor Birch",
+        "es": "Ruta 101, del Prof. Abedul"
+      },
       "method": "Starter",
       "versions": ["emerald"],
       "minLevel": 5,
       "maxLevel": 5
+    },
+    {
+      "species": "surskit",
+      "kind": "wild",
+      "location": {
+        "es": "Rutas 102, 114, 117 y 120",
+        "en": "Routes 102, 114, 117 and 120"
+      },
+      "method": "swarm",
+      "versions": ["emerald"],
+      "notes": "Swarm after mixing records with Ruby or Sapphire · Bulbapedia"
+    },
+    {
+      "species": "meditite",
+      "kind": "trade",
+      "location": {
+        "es": "Intercambio desde Rubí o Zafiro",
+        "en": "Trade from Ruby or Sapphire"
+      },
+      "method": "external-trade",
+      "versions": ["emerald"],
+      "notes": "Not obtainable in Emerald itself · Bulbapedia"
+    },
+    {
+      "species": "roselia",
+      "kind": "trade",
+      "location": {
+        "es": "Intercambio desde Rubí o Zafiro",
+        "en": "Trade from Ruby or Sapphire"
+      },
+      "method": "external-trade",
+      "versions": ["emerald"],
+      "notes": "Not obtainable in Emerald itself · Bulbapedia"
+    },
+    {
+      "species": "zangoose",
+      "kind": "trade",
+      "location": {
+        "es": "Intercambio desde Rubí o Zafiro",
+        "en": "Trade from Ruby or Sapphire"
+      },
+      "method": "external-trade",
+      "versions": ["emerald"],
+      "notes": "Not obtainable in Emerald itself · Bulbapedia"
+    },
+    {
+      "species": "lunatone",
+      "kind": "trade",
+      "location": {
+        "es": "Intercambio desde Rubí o Zafiro",
+        "en": "Trade from Ruby or Sapphire"
+      },
+      "method": "external-trade",
+      "versions": ["emerald"],
+      "notes": "Not obtainable in Emerald itself · Bulbapedia"
+    },
+    {
+      "species": "jirachi",
+      "kind": "event",
+      "location": {
+        "es": "Evento de distribución",
+        "en": "Distribution event"
+      },
+      "method": "event",
+      "versions": ["emerald"],
+      "notes": "Pokémon Channel bonus disc (Europe) or event · Bulbapedia"
     }
   ]
 }

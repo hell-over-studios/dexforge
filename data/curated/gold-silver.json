@@ -4,7 +4,10 @@
     {
       "species": "chikorita",
       "kind": "gift",
-      "location": { "en": "Elm's Lab (starter)", "es": "Laboratorio del Prof. Elm (inicial)" },
+      "location": {
+        "en": "Elm's Lab (starter)",
+        "es": "Laboratorio del Prof. Elm (inicial)"
+      },
       "method": "Starter",
       "versions": ["gold", "silver"],
       "minLevel": 5,
@@ -13,7 +16,10 @@
     {
       "species": "cyndaquil",
       "kind": "gift",
-      "location": { "en": "Elm's Lab (starter)", "es": "Laboratorio del Prof. Elm (inicial)" },
+      "location": {
+        "en": "Elm's Lab (starter)",
+        "es": "Laboratorio del Prof. Elm (inicial)"
+      },
       "method": "Starter",
       "versions": ["gold", "silver"],
       "minLevel": 5,
@@ -22,7 +28,10 @@
     {
       "species": "totodile",
       "kind": "gift",
-      "location": { "en": "Elm's Lab (starter)", "es": "Laboratorio del Prof. Elm (inicial)" },
+      "location": {
+        "en": "Elm's Lab (starter)",
+        "es": "Laboratorio del Prof. Elm (inicial)"
+      },
       "method": "Starter",
       "versions": ["gold", "silver"],
       "minLevel": 5,
@@ -31,7 +40,10 @@
     {
       "species": "eevee",
       "kind": "gift",
-      "location": { "en": "Goldenrod City, from Bill", "es": "Ciudad Trigal, de Bill" },
+      "location": {
+        "en": "Goldenrod City, from Bill",
+        "es": "Ciudad Trigal, de Bill"
+      },
       "method": "Gift",
       "versions": ["gold", "silver"],
       "minLevel": 20,
@@ -52,43 +64,22 @@
     {
       "species": "dratini",
       "kind": "gift",
-      "location": { "en": "Dragon's Den (quiz)", "es": "Cueva del Dragón (pregunta)" },
+      "location": {
+        "en": "Dragon's Den (quiz)",
+        "es": "Cueva del Dragón (pregunta)"
+      },
       "method": "Gift",
       "versions": ["gold", "silver"],
       "minLevel": 10,
       "maxLevel": 10
     },
     {
-      "species": "articuno",
-      "kind": "static",
-      "location": { "en": "Seafoam Islands B4F", "es": "Islas Espuma B4" },
-      "method": "Static",
-      "versions": ["gold", "silver"],
-      "minLevel": 50,
-      "maxLevel": 50
-    },
-    {
-      "species": "zapdos",
-      "kind": "static",
-      "location": { "en": "Power Plant (Kanto)", "es": "Central Energía (Kanto)" },
-      "method": "Static",
-      "versions": ["gold", "silver"],
-      "minLevel": 50,
-      "maxLevel": 50
-    },
-    {
-      "species": "mewtwo",
-      "kind": "static",
-      "location": { "en": "Cerulean Cave (Kanto)", "es": "Cueva Celeste (Kanto)" },
-      "method": "Static",
-      "versions": ["gold", "silver"],
-      "minLevel": 70,
-      "maxLevel": 70
-    },
-    {
       "species": "raikou",
       "kind": "static",
-      "location": { "en": "Johto (roaming)", "es": "Johto (errante)" },
+      "location": {
+        "en": "Johto (roaming)",
+        "es": "Johto (errante)"
+      },
       "method": "Roaming",
       "versions": ["gold", "silver"],
       "minLevel": 40,
@@ -97,7 +88,10 @@
     {
       "species": "entei",
       "kind": "static",
-      "location": { "en": "Johto (roaming)", "es": "Johto (errante)" },
+      "location": {
+        "en": "Johto (roaming)",
+        "es": "Johto (errante)"
+      },
       "method": "Roaming",
       "versions": ["gold", "silver"],
       "minLevel": 40,
@@ -106,7 +100,10 @@
     {
       "species": "ho-oh",
       "kind": "static",
-      "location": { "en": "Tin Tower (with Rainbow Wing)", "es": "Torre Hojalata (con Ala Iris)" },
+      "location": {
+        "en": "Tin Tower (with Rainbow Wing)",
+        "es": "Torre Hojalata (con Ala Iris)"
+      },
       "method": "Static",
       "versions": ["gold"],
       "minLevel": 40,
@@ -115,7 +112,10 @@
     {
       "species": "ho-oh",
       "kind": "static",
-      "location": { "en": "Tin Tower (with Rainbow Wing)", "es": "Torre Hojalata (con Ala Iris)" },
+      "location": {
+        "en": "Tin Tower (with Rainbow Wing)",
+        "es": "Torre Hojalata (con Ala Iris)"
+      },
       "method": "Static",
       "versions": ["silver"],
       "minLevel": 70,
@@ -148,10 +148,156 @@
     {
       "species": "celebi",
       "kind": "event",
-      "location": { "en": "Distribution", "es": "Distribución" },
+      "location": {
+        "en": "Distribution",
+        "es": "Distribución"
+      },
       "method": "Event",
       "versions": ["gold", "silver"],
       "notes": null
+    },
+    {
+      "species": "bulbasaur",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "charmander",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "squirtle",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "omanyte",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "kabuto",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "articuno",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "zapdos",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "moltres",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "mewtwo",
+      "kind": "trade",
+      "location": {
+        "es": "Cápsula del Tiempo (desde Rojo, Azul o Amarillo)",
+        "en": "Time Capsule (from Red, Blue or Yellow)"
+      },
+      "method": "time-capsule",
+      "versions": ["gold", "silver"],
+      "notes": "Not obtainable in Gold/Silver itself · Bulbapedia"
+    },
+    {
+      "species": "mew",
+      "kind": "event",
+      "location": {
+        "es": "Evento de distribución",
+        "en": "Distribution event"
+      },
+      "method": "event",
+      "versions": ["gold", "silver"],
+      "notes": "Event or Time Capsule only · Bulbapedia"
+    },
+    {
+      "species": "scyther",
+      "kind": "wild",
+      "location": {
+        "es": "Parque Nacional",
+        "en": "National Park"
+      },
+      "method": "bug-contest",
+      "versions": ["gold", "silver"],
+      "notes": "Tuesday, Thursday and Saturday · Bulbapedia"
+    },
+    {
+      "species": "pinsir",
+      "kind": "wild",
+      "location": {
+        "es": "Parque Nacional",
+        "en": "National Park"
+      },
+      "method": "bug-contest",
+      "versions": ["gold", "silver"],
+      "notes": "Tuesday, Thursday and Saturday · Bulbapedia"
+    },
+    {
+      "species": "magneton",
+      "kind": "trade",
+      "location": {
+        "es": "Central Energía",
+        "en": "Power Plant"
+      },
+      "method": "npc-trade",
+      "versions": ["gold", "silver"],
+      "notes": "Dugtrio → Magneton (MAGGIE) · Bulbapedia"
     }
   ]
 }
