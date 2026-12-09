@@ -1,6 +1,6 @@
 # Handoff — where the last session stopped
 
-Last updated: 2026-11-21 (14 editions + second UX batch merged)
+Last updated: 2026-12-09 (v0.5.0 released, owner-approved)
 
 ## Exactly where we stopped
 
@@ -30,6 +30,12 @@ Last updated: 2026-11-21 (14 editions + second UX batch merged)
   #69, tag commit `5cdacef`), annotated tag pushed, GitHub release published from that
   section and milestone v0.4.0 closed. **v0.5.0 re-arms the same MINOR gate** — tag only
   after explicit owner approval.
+
+## Release v0.5.0 (2026-12-09)
+
+- Owner (Martin) approved via the design lead; tag `v0.5.0` on the changelog-cut merge, GitHub
+  release from the `[0.5.0]` section, milestone v0.5.0 closed. Next MINOR is v0.6.0 (gym leaders,
+  #5): same gate, tag only after explicit owner approval.
 
 ## Latest (2026-11-21)
 

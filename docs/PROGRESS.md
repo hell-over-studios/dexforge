@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-18
 
-## Current version: v0.3.0 / v0.4.0 released
+## Current version: v0.5.0 released (2026-12-09)
 
 **Status:** v0.4.0 «Moves & offensive coverage» is **released** — owner approved it on
 2026-11-18; tag `v0.4.0` @ `5cdacef`, GitHub release published and the milestone closed.
@@ -16,7 +16,7 @@ data".
 | v0.2.0 team builder core         | 100% | released 2026-11-10 · tag @ 45e5267 (includes drawer-in-place + artwork-only fixes)                |
 | v0.3.0 team analysis             | 100% | released 2026-11-10 · tag @ 86bfd39 (analysis layer, defensive table, radar+roles, suggestions v1) |
 | v0.4.0 moves/offense             | 100% | released 2026-11-18 · tag @ 5cdacef (moves pipeline, picker + share v2, coverage, abilities)       |
-| v0.5.0 encounters UI             | 0%   | curated-data issues #2–#4 opened for collaborators                                                 |
+| v0.5.0 encounters UI             | 100% | released 2026-12-09 (encounters + curated Gen 1–3, 19 editions, «Revista»)                         |
 | v0.6.0 gym leaders               | 0%   | data-model issue #5 opened                                                                         |
 | v1.0.0 share/polish              | 0%   |                                                                                                    |
 
