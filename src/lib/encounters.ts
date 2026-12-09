@@ -55,6 +55,10 @@ const METHOD_LABELS: Record<string, LocalizedText> = {
   gift: { es: 'Regalo', en: 'Gift' },
   'gift-egg': { es: 'Huevo regalo', en: 'Gift egg' },
   'npc-trade': { es: 'Intercambio', en: 'In-game trade' },
+  'time-capsule': { es: 'Cápsula del Tiempo', en: 'Time Capsule' },
+  'external-trade': { es: 'Intercambio desde otro juego', en: 'Trade from another game' },
+  'bug-contest': { es: 'Concurso de Captura de Bichos', en: 'Bug-Catching Contest' },
+  swarm: { es: 'Enjambre', en: 'Swarm' },
   static: { es: 'Estático', en: 'Static' },
   event: { es: 'Evento', en: 'Event' },
   'colosseum-bonus-disc-jpn': {

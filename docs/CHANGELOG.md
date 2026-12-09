@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Curated encounter data for the launch games (#2, #3, #4), checked on Bulbapedia: Red/Blue, Gold/Silver and Emerald now explain how to get every species in their dex (151/251/202). Gold/Silver gains the Bug-Catching Contest (Scyther, Pinsir), the Power Plant Magneton trade and Time Capsule-only species; Emerald gains the Surskit swarm and the trade/event-only species (Meditite, Roselia, Zangoose, Lunatone, Jirachi). New method labels: Cápsula del Tiempo, Concurso de Captura de Bichos, Enjambre, Intercambio desde otro juego.
+
+### Fixed
+
+- Gold/Silver no longer lists Articuno, Zapdos and Mewtwo as catchable statics: in Gold/Silver they are Time Capsule or event only.
 - “Dónde encontrarlo” in every Pokémon sheet (T5.2, #73): a collapsible block with a one-line summary, encounters grouped by wild / gifts / trades / statics / events with location, method, levels and rate, a `curado` marker on curated rows and version chips only for version exclusives.
 - Evolution family strip and “Solo por evolución” hint (T5.3, #71): every stage with its localized trigger (level, stone, friendship, trade + item), the current species highlighted and species outside the game marked; species with no encounters point to the nearest obtainable pre-evolution (“Consigue a Gloom y evoluciónalo: Piedra Solar”). Pure `src/lib/evolution.ts`.
 - Every remaining region (19 editions in total): Sword/Shield (Galar + Isle of Armor + Crown Tundra), Legends: Arceus (Hisui) and Scarlet/Violet (Paldea + Kitakami + Blueberry). Regional forms now cover Galar, Hisui and Paldea too (Galarian Meowth, Hisuian Growlithe, Paldean Wooper and Tauros breeds…), with official names and Showdown species (`Meowth-Galar`, `Tauros-Paldea-Combat`). `data:check` asserts one regional form per game.
