@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-09
+
+Encounters, curated data and a new identity: every region from Kanto to Paldea (19
+editions with Alolan, Galarian, Hisuian and Paldean forms), “Dónde encontrarlo” with the
+evolution family in every Pokémon sheet, complete curated availability for Red/Blue,
+Gold/Silver and Emerald, the «Revista» magazine identity with its anvil-Pokédex logo, and
+a reworked workbench (team sheet, index filters, analysis tabs, Showdown import/export,
+example teams, phone layout). Owner-approved 2026-12-09.
+
 ### Added
 
 - Curated encounter data for the launch games (#2, #3, #4), checked on Bulbapedia: Red/Blue, Gold/Silver and Emerald now explain how to get every species in their dex (151/251/202). Gold/Silver gains the Bug-Catching Contest (Scyther, Pinsir), the Power Plant Magneton trade and Time Capsule-only species; Emerald gains the Surskit swarm and the trade/event-only species (Meditite, Roselia, Zangoose, Lunatone, Jirachi). New method labels: Cápsula del Tiempo, Concurso de Captura de Bichos, Enjambre, Intercambio desde otro juego.
@@ -134,7 +143,8 @@ data pipeline that turns PokeAPI into static, game-accurate JSON.
 - ESLint (flat) + Prettier configs, editorconfig.
 - GitHub community files: labels, milestones, issue templates (bug / feature / data correction), PR template, collaborator issues (#2–#9).
 
-[Unreleased]: https://github.com/hell-over-studios/dexforge/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/hell-over-studios/dexforge/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/hell-over-studios/dexforge/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/hell-over-studios/dexforge/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/hell-over-studios/dexforge/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/hell-over-studios/dexforge/compare/v0.1.0...v0.2.0
